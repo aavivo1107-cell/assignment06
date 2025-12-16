@@ -1,7 +1,7 @@
 import { useState } from "react"
 
 function Agecomponents(){
-    const name = "Thitikan"
+    const name = "Parichat"
     const [age, setAge] = useState(20)
 
     function add() {

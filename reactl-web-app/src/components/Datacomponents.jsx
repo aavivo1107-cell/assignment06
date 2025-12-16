@@ -2,8 +2,8 @@ import { useState } from "react"
 
 function Datacomponents(){
      const [data, setData] = useState([
-        { id: 1, name: "แพร", gender: "หญิง" },
-        { id: 2, name: "ไผ่", gender: "หญิง" }
+        { id: 1, name: "ไผ่", gender: "หญิง" },
+        { id: 2, name: "แพร", gender: "หญิง" }
       ])
     
       const [show, setShow] = useState(true)
